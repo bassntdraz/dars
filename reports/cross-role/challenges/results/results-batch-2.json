@@ -1,0 +1,38 @@
+{
+ "TC-CH-130": {
+  "status": "Passed",
+  "actual": "create form present for the student: false; url: /ar/student",
+  "bug": "",
+  "at": "2026-12-02T09:43:43.964Z"
+ },
+ "TC-CH-131": {
+  "status": "Passed",
+  "actual": "status 403; code 403; message: هذه الخدمة غير متاحة لنوع حسابك",
+  "bug": "",
+  "at": "2026-12-02T09:43:51.632Z"
+ },
+ "TC-CH-133": {
+  "status": "Passed",
+  "actual": "url after opening the list without a session: /ar/login",
+  "bug": "",
+  "at": "2026-12-02T09:44:05.533Z"
+ },
+ "TC-CH-110": {
+  "status": "Passed",
+  "actual": "code 200; teacher challenges visible to the assistant: 1 (ids 96)",
+  "bug": "",
+  "at": "2026-12-02T09:44:10.835Z"
+ },
+ "TC-CH-103": {
+  "status": "Passed",
+  "actual": "platform challenges in the teacher lists: 0",
+  "bug": "",
+  "at": "2026-12-02T09:44:17.339Z"
+ },
+ "TC-CH-120": {
+  "status": "Passed",
+  "actual": "task type and file types shown: true; sample: QA تحدي مهمة للصفين | QA تحدي مهمة للصفين | ali | المدة: 1 ساعة | وقت الإنشاء: 22/11/2026 - 2:14 م | نوع التحدي: | مهمة - رفع ملف JPG, JPEG, PNG, PDF, DOC, DOCX",
+  "bug": "",
+  "at": "2026-12-02T09:44:31.144Z"
+ }
+}

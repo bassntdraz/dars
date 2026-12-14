@@ -1,0 +1,15 @@
+
+# Playwright
+node_modules/
+# Generated output: Playwright results/reports and per-run test state
+/output/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Saved browser sessions (approved trainer etc.)
+/auth/.auth/
+
+
+# Local test secrets
+.env

@@ -1,0 +1,4 @@
+Observed 2026-11-16 on the data trainer's booked consultation (read-only), bookings page, tab "مكتمل" (Completed): 11 rows.
+Row badges seen: "مكتمل" (booking 713532, 2026/11/05 02:15 PM) and "مؤكد" (Confirmed) for the others, e.g. 731089 (01:45 PM), 631164 (01:00 PM), 303415 (12:15 PM), all dated 2026/11/05.
+Expected (sheet TR-CON-044): bookings are displayed under their correct statuses and tabs (Completed tab -> Completed status).
+Tab "قادمة": 1 row, badge "قادمة" (booking 122113, 2026/11/30). Tab "ملغي": 3 rows, badge "ملغي".

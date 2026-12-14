@@ -1,0 +1,44 @@
+{
+ "TC-CH-063-119": {
+  "status": "Passed",
+  "actual": "grade-2 student sees 119 (grades 2 and 3): true",
+  "bug": "",
+  "at": "2026-12-02T11:33:34.100Z"
+ },
+ "TC-CH-070-119": {
+  "status": "Not run",
+  "actual": "Join on 119 reached the solve URL; the answer-choice count was read before the page finished loading. Re-run needed (joins and finishes for 119 are confirmed by TC-CH-083-119 and TC-CH-084-119).",
+  "bug": "",
+  "at": "2026-12-02T11:36:45.353Z"
+ },
+ "TC-CH-083-119": {
+  "status": "Passed",
+  "actual": "student C finished 119: participated true; expected score 20",
+  "bug": "",
+  "at": "2026-12-02T11:34:14.467Z"
+ },
+ "TC-CH-084-119": {
+  "status": "Passed",
+  "actual": "student F finished 119: participated true; expected score 16",
+  "bug": "",
+  "at": "2026-12-02T11:34:39.670Z"
+ },
+ "TC-CH-121": {
+  "status": "Failed",
+  "actual": "Task 120: clicking اشترك في التحدي does not join the student (has_participated stays false, the join button stays). After clicking, a file input appears (student-challenge-solution) and a file can be chosen, but there is no submit control and the file is not saved (attachment null on the API).",
+  "bug": "BUG-CH-04",
+  "at": "2026-12-02T11:36:45.353Z"
+ },
+ "TC-CH-090": {
+  "status": "Failed",
+  "actual": "The student leaderboard (لوحة الأوائل) ranks students by points (0 for the winner of challenge 117). Challenge results do not feed the leaderboard.",
+  "bug": "BUG-CH-05",
+  "at": "2026-12-02T11:40:54.618Z"
+ },
+ "TC-CH-121-check": {
+  "status": "Not run",
+  "actual": "Challenge 121 (multiple choice): not joined yet; can_participate = true.",
+  "bug": "",
+  "at": "2026-12-02T11:40:54.618Z"
+ }
+}

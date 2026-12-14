@@ -1,0 +1,107 @@
+{
+ "119": {
+  "title": "QA تحدي شامل صح وخطأ 10 أسئلة",
+  "type": "questions",
+  "verified": "pending",
+  "duration": 1,
+  "questions": 10,
+  "descLen": 1813,
+  "sampleQuestion": {
+   "id": 206,
+   "title": "سؤال صح وخطأ رقم 1: الرياضيات علم يهتم بالأعداد والأشكال والعلاقات بينها",
+   "answer_type": "true_false",
+   "grade": 2,
+   "order": 1,
+   "options": [
+    {
+     "id": 484,
+     "text": "صح",
+     "is_correct": true,
+     "order": 1
+    },
+    {
+     "id": 485,
+     "text": "خطأ",
+     "is_correct": false,
+     "order": 2
+    }
+   ]
+  },
+  "classrooms": [
+   "الصف الثاني",
+   "الصف الثالث"
+  ]
+ },
+ "120": {
+  "title": "QA تحدي شامل مهمة الصفين",
+  "type": "task",
+  "verified": "pending",
+  "duration": 1,
+  "questions": 0,
+  "descLen": 1382,
+  "sampleQuestion": null,
+  "classrooms": [
+   "الصف الثاني",
+   "الصف الثالث"
+  ]
+ },
+ "121": {
+  "title": "QA تحدي شامل اختياري 10 أسئلة",
+  "type": "questions",
+  "verified": "pending",
+  "duration": 1,
+  "questions": 10,
+  "descLen": 1813,
+  "sampleQuestion": {
+   "id": 216,
+   "title": "سؤال اختيار متعدد رقم 1: اختر الإجابة الصحيحة",
+   "answer_type": "multiple_choice",
+   "grade": 2,
+   "order": 1,
+   "options": [
+    {
+     "id": 504,
+     "text": "إجابة أولى",
+     "is_correct": false,
+     "order": 1
+    },
+    {
+     "id": 505,
+     "text": "إجابة ثانية",
+     "is_correct": true,
+     "order": 2
+    },
+    {
+     "id": 506,
+     "text": "إجابة ثالثة",
+     "is_correct": false,
+     "order": 3
+    },
+    {
+     "id": 507,
+     "text": "إجابة رابعة",
+     "is_correct": false,
+     "order": 4
+    }
+   ]
+  },
+  "classrooms": [
+   "الصف الثاني",
+   "الصف الثالث"
+  ]
+ },
+ "currentTitles": [
+  [
+   121,
+   "QA تحدي شامل اختياري 10 أسئلة"
+  ],
+  [
+   120,
+   "QA تحدي شامل مهمة الصفين"
+  ],
+  [
+   119,
+   "QA تحدي شامل صح وخطأ 10 أسئلة"
+  ]
+ ]
+}

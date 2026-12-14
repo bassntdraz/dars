@@ -1,0 +1,47 @@
+{
+ "tc013": {
+  "diffAfterUpload": "إضافة تحدي | صورة | رفع الصورة | cover-2mb-plus1.png | عنوان التحدي | الجائزة | الصف | تحديد الكل | مادة الرياضيات | الكيمياء | مدة التحدي بالساعات | نوع التحدي | أسئلة | مهمة | Q1 | أضف سؤالك | ؟ | صح/خطأ | اختر | السؤال | صح | خطأ | درجة السؤال | إضافة سؤال آخر | الوصف | * | إنشاء",
+  "hasMessageNear": false
+ },
+ "tc025": {
+  "radioBeforeText": 1,
+  "checkedBefore": "false",
+  "checkedAfterText": "false"
+ },
+ "tc042": {
+  "title": "QA تحدي عشرة صح وخطأ",
+  "prize": "QA جائزة عشرة",
+  "duration": 1,
+  "type": "questions",
+  "questions": 10,
+  "classrooms": [
+   {
+    "id": 3,
+    "name": "الصف الثالث",
+    "is_full_year": false
+   },
+   {
+    "id": 2,
+    "name": "الصف الثاني",
+    "is_full_year": false
+   }
+  ],
+  "materials": [
+   "مادة الرياضيات"
+  ],
+  "descLen": 1990,
+  "endsAt": "2026-11-22 15:34:42"
+ },
+ "tc040": {
+  "inPrevious": true,
+  "previousIds": [
+   115,
+   114,
+   113,
+   110,
+   107,
+   97,
+   96
+  ]
+ }
+}

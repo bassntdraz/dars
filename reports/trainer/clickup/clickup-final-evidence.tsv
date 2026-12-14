@@ -1,0 +1,73 @@
+74	PASS	Working hours page: Arabic shows "من" on the right and "إلى" on the left, English shows From on the left and To on the right; slot summaries read start then end in both directions (light/dark, ar/en screenshots).
+76	PASS	Consultation cards on /ar/trainer/consulting are roomy, a long English title wraps to two lines and is shown fully, equal card heights, also fine at 390px.
+77	PASS	Booking cards in consultation details (desktop ar/en and 390px) fit their content; the cancel button text stays inside the button, no horizontal overflow.
+80	PASS	Cancelled booking cards (cancelled tab on the bookings page, ar/en/390px) fit the cancellation reason, long text wraps inside the card, no overflow. Note: consultation details only list upcoming bookings, so verified on the bookings page card.
+108	PASS	Consultation 25 (no recent bookings, 1 rating) shows both the bookings section with an empty-state message plus "view all", and the ratings section with the rating.
+86	PASS	Wallet cards use more than two colours: green (earnings), red (fines/admin deduction), blue-grey (top-up), blue (cancellation compensation), in light and dark themes with the sign still shown.
+91	PASS	Withdrawal on disposable A: 100, 50.5, 0.5, 2 pass to bank selection with no decimal message; 1.234 and 1.2345 show the two-decimals message; 0/-5 and abc and 5000 each show their own specific messages.
+92	PASS	Add bank account with holder "Ahmed @#$%" on disposable A is rejected on the form with "غير مسموح باستخدام الرموز"; no account saved (API side not tested separately).
+83	PASS	dataTrainer, dark mode, /ar/trainer/courses screenshot: the course card description is clearly readable (light gray on dark card).
+84	PASS	dataTrainer, dark: Privacy and Terms pages (ar and en) use a desktop layout with a centred content card, themed dark, and stay readable at 390px width. "About us" is only a section header in settings (no page of its own), so not separately checked.
+85	PASS	dataTrainer, dark, /en/trainer: the year selector "2026" above the earnings chart is clearly visible without hovering.
+89	PASS	dataTrainer, /ar/trainer/content-management-requests: cards are now full-width single column and the title shows completely. Only one request exists, so a very long title was not tested.
+94	PASS	dataTrainer: the header has no search bar any more (only menu, language, theme, messages, notifications buttons), which satisfies the "remove it" option.
+106	PASS	dataTrainer, /en/trainer: sidebar icon-to-title spacing is tight and consistent on all items (zoomed screenshot), no gap.
+95	PASS	dataTrainer, /ar/trainer/messages: only one course-chat list, no student/group tabs. API enforcement was not tested.
+96	PASS	dataTrainer, course room 227, dark and light: the close/lock-chat control at the top of the room is clearly visible in dark mode (white icon). Exact match to Figma design not verifiable.
+97	PASS	dataTrainer, room 227: mic button "تسجيل رسالة صوتية" exists; clicking it (fake mic, nothing sent) shows "إلغاء التسجيل" and "إيقاف التسجيل"; an existing voice message plays with a duration (0:05).
+98	PASS	dataTrainer, room 227, dark, zoomed: the attach-file (paperclip) icon is bright white and visible; the image icon is dimmer gray but still visible.
+99	PASS	dataTrainer, /ar/trainer/notifications: all 54 cards, including ones with 33-39 char single-line descriptions, are the same height (191px, description area reserved for 2 lines).
+100	PASS	disposableTrainerB, profile edit: typing "invalid data" in the email field shows the field-level message "أدخل بريدًا إلكترونيًا صحيحًا." and the Save button is disabled; a valid email re-enables Save. Nothing was saved; duplicate-email case not tested.
+103	PASS	Profile on disposableTrainerB (light) and dataTrainer (dark): each certificate card shows a pencil edit icon (plus zoom and delete) and is visible in both themes. Clicking it was not exercised.
+120	PASS	Filled the publish dialog and double-clicked 'نشر': only 1 POST /teacher/books was sent and the book list contains exactly 1 book with that title.
+133	PASS	My Books download button on the first card downloaded a valid PDF (%PDF-, 854 KB); the download-links API returned 200 and the signed file URL 302 to the file.
+134	PASS	Book details in My Books has an eye button per file that opens a viewer dialog with the PDF (paging, zoom, download, open in new tab); the file loaded from the CDN.
+137	PASS	Printed book details (my-bag/books/61) shows the admin note on 3 separate lines (white-space: pre-line) as entered.
+127	PASS	Teacher details of book 121 (4-line CRLF description) and the student's My Books details of the same book both render the 4 lines separately (white-space: pre-line); Arabic only, English not checked.
+128	PASS	Printed-copy dialog has a country-code button (+20 with flag) beside the phone field; invalid values (123, 0101234) show 'رقم الهاتف غير صحيح، تأكد من كود الدولة والرقم' on the field before submitting, and a valid +20 number clears it. Student only; guardian not checked.
+129	PASS	Dark mode screenshots of student home, guardian home and student store: card descriptions are clearly readable and the 'عرض الكل' link beside 'الكتب الأكثر مبيعًا' is visible.
+131	PASS	Store sort menu (student and parent) now offers only: وصل حديثًا, الأكثر مبيعًا, الأقل سعرًا, الأعلى سعرًا; 'الأعلى تقييم' is gone.
+135	PASS	Guardian selected child 'طالب ثاني' (id 944): selection survived store navigation, back to home and a full reload; store requests use student_id=944 and book links carry student_id=944. The actual purchase was not made (no payment allowed), so the order target was not verified.
+136	PASS	My Books grade filter lists الكل, الثالث, السابع and the 'الكل' view shows books of both grades (a grade-7 book and grade-3 books), each labelled with its grade; filter selects one grade or all.
+112	PASS	Dark-mode screenshot of /ar/student/trainers: consultation cards show trainer name and price clearly legible.
+113	PASS	Trainers page has search (title/trainer), rating, field and price filters; search "Shared" narrows list, nonsense shows empty state with "clear search and filters".
+116	PASS	Cards show real titles (e.g. "FX Shared2 ...", long titles ellipsized), not generic "استشارة مهنية".
+111	PASS	Dark-mode home screenshot: every "عرض الكل" link is visible (rgb 159,173,188 on rgb 10,20,31).
+114	PASS	Page-number pagination (prev, "1 2", next with per-page aria labels) shown on both /student/trainers and /student/courses; ellipsis not exercisable with only 2 pages.
+72	PASS	Courses rating filter 4.0 applied shows a chip with a clear button (aria "إزالة فلتر التقييم"); clicking it restores the full unfiltered list.
+71	PASS	Lecture timeline line (desktop 3-lecture course and phone view) ends at the last lecture, none drawn after it; single-lecture course not tested.
+79	PASS	English trainer tab shows "Other courses by this trainer" under the intro video, cards are compact image+title+description and the whole card is a link to the course.
+69	PASS	390x844 screenshots in AR and EN of course content: buttons full width, helper text wraps, no horizontal scroll; landscape not tested.
+70	PASS	Button now reads "مجتمع الكورس" (AR) / "Course community" (EN) instead of talk to the teacher.
+117	PASS	Booking detail shows "إلغاء الحجز" (AR) and "Cancel booking" (EN) for an upcoming booking; not clicked.
+118	PASS	Existing student-cancelled booking (bookStudent): list card shows "ملغي من قبلك", detail shows heading "سبب الإلغاء" + "ملغي من قبلك" + the reason, no bare "مستفيد/مدرب" word; trainer-cancelled case not available.
+119	PASS	Parent "استشارات ابنائي" tab has a child filter (all children + each child); selecting "طالب اول" leaves only that child's booking; each booking shows "لـ <child name>".
+149	PASS	Parent EN teacher page (teachers/500?material_id=115): "Subscribe to chapter" text wraps inside its button at 1366 and 390 widths.
+139	PASS	Session bookTeacher, create form: a new optional question starts with all 4 choices unchecked (also after picking a true/false answer then switching type); the 'select the correct answer' error shows only while none is chosen and disappears after ticking one choice.
+141	PASS	Session bookTeacher: typing a title then pressing back shows a sheet ('في حالة الخروج؟ ... ستفقد جميع البيانات') with 'تراجع' (stays, data kept) and 'متأكد' (leaves to the list); back with no changes leaves with no sheet.
+142	PASS	Session bookTeacher: challenge 106 (is_verified=pending, label 'قيد المراجعة') details page shows the 'تعيين مساعد' button next to تعديل/حذف. Did not click it.
+147	PASS	Session chStudentB on open true/false+multiple-choice challenge 44: participate POST returned answers saved ([{question_id:44,option_ids:[112]},{45,[114]}]) and score 8/8 (100%), not 0. Old challenge 107 data from 22/11 still shows score 0 with empty answers, but that was before this fresh run.
+75	FAIL	Front end now enforces title 2-150 and years 1-100 / price up to 999,999, but the API still rejects years 100 ("not greater than 60") and price 999999 ("not greater than 100000") with 422; description textarea has maxlength 1000.
+87	FAIL	Details dialog now varies by type (consultation earnings show price/commission, fines show name/consultation number, top-up only id/date), but there are no per-type icons: list rows have no icon and the dialog uses the same check/X mark for all credits/debits.
+88	FAIL	On /ar/trainer/wallet at 1366px the latest-transactions card is still placed beside the balance card rather than under it.
+93	FAIL	dataTrainer, /ar and /en trainer header still shows the welcome sentence ("مرحبًا بك في لوحة التحكم" / "Welcome to the dashboard."); the only number is the notification badge (52), not a user number.
+124	FAIL	Header now reads 'تفاصيل الكتاب' (fixed) but the book details page has no lecture/exam tabs at all (the tabs المحاضرات/الكتب/الامتحانات الشاملة exist only on the books list page).
+130	FAIL	Store subject filter (student, grade 3) lists only 'الكل' because the materials API returns an empty list, so no grade subject is offered; My Books has no subject filter at all, only a grade filter.
+110	FAIL	On /en/student/courses card details are LTR, but Arabic text in cards (title "كورس معدل", description) has direction ltr/start-aligned, so text direction does not follow the text language.
+107	FAIL	Subscribed course content page (phone screenshot) shows upcoming lecture greyed with lock and non-clickable; note: on the unsubscribed overview Content tab upcoming titles still use the normal colour.
+78	RETEST	Cannot test: only upcoming bookings 4-6 hours away exist (cancel button shown, no start button, which looks right); no booking exists inside the start window or the cancellation cut-off, and the cut-off values are undefined.
+81	RETEST	No trainer account with a negative balance (data trainer 280, disposable A 308); cannot produce fines without admin action.
+82	RETEST	Needs a real payment gateway round-trip (top-up/booking/course/package); not done to avoid spending money.
+104	RETEST	Needs sending a large attachment in a course chat room; the only room is on dataTrainer (read-only) and disposableTrainerB has no chat rooms (all courses pending review).
+102	RETEST	Needs a rejected document request with a reason; none exists on dataTrainer or disposableTrainerB (content-management list empty/only in-review) and creating one needs an admin.
+126	RETEST	Edit request on a verified book shows the sheet 'تم إرسال طلبك إلى الإدارة' (auto-closes after ~2s), but the delete-request sheet could not be tested because submitting a delete request was blocked by the permission system.
+125	RETEST	Teacher details shows the cover cropped (object-fit cover, 384x177 frame) while the student's details shows the whole cover letterboxed (object-fit contain, 511x236), so they do not match; the design frame is unknown so I cannot judge pass or fail confidently.
+138	RETEST	No admin account to approve/reject a book; teacher notifications contain approvals for book EDIT requests ('وافقت الإدارة على تعديل بيانات الكتاب') but no notification could be tied to a new book approval or rejection.
+123	RETEST	No subscribers-only book is visible to the book student/guardian now (book 139 shows 'not available in the current term'; the store lists only 6 non-subscriber books), so the buy-button condition cannot be produced.
+132	RETEST	English store (student and guardian) has no title long enough to be truncated (6 short books), and new books need admin approval; CSS shows dir=auto with ellipsis but the real cut could not be observed.
+115	RETEST	Ticket is ambiguous (courses vs consultations) and no course notes field exists; the consultation booking page could not be opened because /student/trainers/<id> currently returns a raw SQL "Column id in WHERE is ambiguous" error for every consultation.
+145	RETEST	Subscribe flow not reachable without payment: from the Home teachers cards, student accounts (graduateStudent2, schoolStudent, chStudentC) get "This teacher does not teach this material in your class"; subscription creation/payment redirect not checked.
+105	RETEST	No closed course chat available (course 57 community shows an open composer) and closing one needs a trainer-owned course with a subscribed student, which was not set up.
+143	RETEST	Session bookTeacher: the create form shows 'لا توجد مواد متاحة للبث بعد' with no subject/grade selector because GET teacher/my-classrooms returns an empty list for this teacher now, so the subject/grade lists (and any select-all) cannot be reached.
+144	RETEST	Session bookTeacher: all 11 of the teacher's challenges are pending review (none approved/running); delete on a pending one opens a direct 'حذف التحدي نهائيًا' confirmation, not the delete-request flow, so the admin-sent sheet needs an approved challenge (admin action). Not confirmed.
+146	RETEST	Session bookTeacher: no finished challenge without participants exists (teacher has only pending challenges; only finished ones seen, 97 and 107, have participants), and a challenge cannot be approved/finished without admin action.

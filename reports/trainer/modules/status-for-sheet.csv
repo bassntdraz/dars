@@ -1,0 +1,181 @@
+TC ID,Status
+TR-CMR-001,Passed
+TR-CMR-002,Passed
+TR-CMR-003,Passed
+TR-CMR-004,Failed
+TR-CMR-005,Passed
+TR-CMR-006,Passed
+TR-CMR-007,Passed
+TR-CMR-008,Blocked (data)
+TR-CMR-009,Passed
+TR-CMR-010,Passed
+TR-CMR-011,Passed
+TR-CMR-012,Passed
+TR-CMR-013,Passed
+TR-CMR-014,Passed
+TR-CMR-015,Passed
+TR-CMR-016,Passed
+TR-CMR-017,Pending admin
+TR-CMR-018,Pending admin
+TR-CMR-019,Passed
+TR-CMR-020,Blocked (data)
+TR-CMR-021,Blocked (environment)
+TR-CMR-022,Pending admin
+TR-CMR-023,Pending admin
+TR-CMR-024,Failed
+TR-CMR-025,Passed
+TR-CMR-026,Passed
+TR-CMR-027,Passed
+TR-CMR-028,Blocked (data)
+TR-CON-001,Passed
+TR-CON-002,Passed
+TR-CON-003,Failed
+TR-CON-004,Passed
+TR-CON-005,Passed
+TR-CON-006,Passed
+TR-CON-007,Passed
+TR-CON-008,Blocked
+TR-CON-009,Failed
+TR-CON-010,Failed
+TR-CON-011,Passed
+TR-CON-012,Failed
+TR-CON-013,Failed
+TR-CON-014,Passed
+TR-CON-015,Passed
+TR-CON-016,Passed
+TR-CON-017,Passed
+TR-CON-018,Passed
+TR-CON-019,Passed
+TR-CON-020,Passed
+TR-CON-021,Passed
+TR-CON-022,Passed
+TR-CON-023,Passed
+TR-CON-024,Passed
+TR-CON-025,Passed
+TR-CON-026,Passed
+TR-CON-027,Passed
+TR-CON-028,Passed
+TR-CON-029,Passed
+TR-CON-030,Passed
+TR-CON-031,Passed
+TR-CON-032,Passed
+TR-CON-033,Out of scope (decided by owner)
+TR-CON-034,Passed
+TR-CON-035,Passed
+TR-CON-036,Passed
+TR-CON-037,Blocked
+TR-CON-038,Passed
+TR-CON-039,Passed
+TR-CON-040,Passed
+TR-CON-041,Passed
+TR-CON-042,Passed
+TR-CON-043,Passed
+TR-CON-044,Failed
+TR-CON-045,Passed
+TR-CON-046,Passed
+TR-CON-047,Blocked
+TR-CON-048,Blocked
+TR-CON-049,Blocked
+TR-CON-050,Blocked
+TR-CON-051,Passed
+TR-CON-052,Blocked
+TR-CON-053,Passed
+TR-CON-054,Passed
+TR-CON-055,Passed
+TR-CON-056,Passed
+TR-CON-057,Blocked
+TR-CON-058,Blocked
+TR-CON-059,Blocked
+TR-CON-060,Failed
+TR-CON-061,Failed
+TR-CON-062,Failed
+TR-CON-063,Passed
+TR-CON-064,Passed
+TR-CON-065,Passed
+TR-CON-066,Passed
+TR-CON-067,Passed
+TR-CON-068,Passed
+TR-CON-069,Passed
+TR-CON-070,Blocked
+TR-CON-071,Blocked
+TR-CON-072,Blocked
+TR-CON-073,Passed
+TR-WAL-001,Passed
+TR-WAL-002,Passed
+TR-WAL-003,Passed
+TR-WAL-004,Passed
+TR-WAL-005,Passed
+TR-WAL-006,Passed
+TR-WAL-007,Passed
+TR-WAL-008,Passed
+TR-WAL-009,Blocked (payable data)
+TR-WAL-010,Blocked (payable data)
+TR-WAL-011,Blocked (payable data)
+TR-WAL-012,Blocked (payable data)
+TR-WAL-013,Blocked (payable data)
+TR-WAL-014,Blocked (payable data)
+TR-WAL-015,Blocked (payable data)
+TR-WAL-016,Blocked (payable data)
+TR-WAL-017,Passed
+TR-WAL-018,Passed
+TR-WAL-019,Passed
+TR-WAL-020,Failed
+TR-WAL-021,Passed
+TR-WAL-022,Passed
+TR-WAL-023,Passed
+TR-WAL-024,Passed
+TR-WAL-025,Passed
+TR-WAL-026,Passed
+TR-WAL-027,Passed
+TR-WAL-028,Passed
+TR-WAL-029,Passed
+TR-WAL-030,Passed
+TR-WAL-031,Failed
+TR-WAL-032,Passed
+TR-WAL-033,Passed
+TR-WAL-034,Blocked (data)
+TR-WAL-035,Passed
+TR-WAL-036,Blocked (data)
+TR-WAL-037,Blocked (date: last week of month)
+TR-WAL-038,Passed
+TR-WAL-039,Passed
+TR-WAL-040,Passed
+TR-WAL-041,Pending admin
+TR-WAL-042,Passed
+TR-WAL-043,Blocked (date: last week of month)
+TR-WAL-044,Blocked (date: last week of month)
+TR-WAL-045,Blocked (date: last week of month)
+TR-WAL-046,Pending decision
+TR-WAL-047,Blocked (date: last week of month)
+TR-WAL-048,Blocked (date: last week of month)
+TR-WAL-049,Blocked (date: last week of month)
+TR-WAL-050,Pending admin
+TR-WAL-051,Pending admin
+TR-WAL-052,Pending admin
+TR-WAL-053,Pending admin
+TR-WAL-054,Blocked (date: last week of month)
+TR-WAL-055,Passed
+TR-WAL-056,Passed
+TR-WAL-057,Passed
+TR-WAL-058,Passed
+TR-WAL-059,Blocked (date: last week of month)
+TR-WAL-060,Blocked (data)
+TR-WAL-061,Blocked (data)
+TR-WAL-062,Blocked (data)
+TR-WAL-063,Blocked (data)
+TR-WAL-064,Blocked (data)
+TR-WAL-065,Passed
+TR-WAL-066,Pending admin
+TR-WAL-067,Pending admin
+TR-WAL-068,Pending admin
+TR-WAL-069,Blocked (date: last week of month)
+TR-WAL-070,Blocked (date: last week of month)
+TR-WAL-071,Blocked (date: last week of month)
+TR-WAL-072,Passed
+TR-WAL-073,Pending admin
+TR-WAL-074,Pending admin
+TR-WAL-075,Pending admin
+TR-WAL-076,Pending admin
+TR-WAL-077,Blocked (payable data)
+TR-WAL-078,Pending admin
+TR-WAL-079,Pending admin

@@ -1,0 +1,29 @@
+{
+  "name": "dars",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for the Dars (20Minute) platform: roles first, modules inside each role.",
+  "type": "module",
+  "license": "ISC",
+  "scripts": {
+    "test": "playwright test",
+    "test:trainer": "playwright test tests/trainer",
+    "test:teacher": "playwright test tests/teacher",
+    "test:student": "playwright test tests/student/01-registration",
+    "test:student:all": "playwright test tests/student",
+    "test:guardian": "playwright test tests/guardian",
+    "test:cross-role": "playwright test tests/cross-role",
+    "test:books": "node scripts/run-ordered.js books",
+    "test:challenges": "node scripts/run-ordered.js challenges",
+    "test:headed": "playwright test --headed --project=chromium",
+    "test:all-browsers": "cross-env BROWSERS=chromium,firefox,webkit playwright test",
+    "list": "playwright test --list",
+    "coverage": "node scripts/check-coverage.js",
+    "summary": "node scripts/summary.js",
+    "blockers-doc": "node scripts/generate-blockers-doc.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.5",
+    "cross-env": "^10.1.0"
+  }
+}

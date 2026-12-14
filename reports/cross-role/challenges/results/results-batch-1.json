@@ -1,0 +1,134 @@
+{
+ "TC-CH-006": {
+  "status": "Passed",
+  "actual": "request sent: false; message shown: true",
+  "bug": "",
+  "at": "2026-12-02T09:01:08.189Z"
+ },
+ "TC-CH-008": {
+  "status": "Passed",
+  "actual": "request sent: false; message shown: true",
+  "bug": "",
+  "at": "2026-12-02T09:01:24.202Z"
+ },
+ "TC-CH-010": {
+  "status": "Passed",
+  "actual": "request sent: false; message shown: true",
+  "bug": "",
+  "at": "2026-12-02T09:01:39.968Z"
+ },
+ "TC-CH-011": {
+  "status": "Failed",
+  "actual": "The description field stores 2001 characters (no limit on the field). Server-side behaviour not tested.",
+  "bug": "BUG-CH-03",
+  "at": "2026-12-02T09:15:26.440Z"
+ },
+ "TC-CH-012": {
+  "status": "Passed",
+  "actual": "request sent: false; message shown: true",
+  "bug": "",
+  "at": "2026-12-02T09:02:36.311Z"
+ },
+ "TC-CH-013": {
+  "status": "Failed",
+  "actual": "Picking a 2MB+1 image shows no size message on the form; the file name is just listed (checked by reading the page after the upload, no submit). The server-side size check was not tested to avoid creating data.",
+  "bug": "BUG-CH-02",
+  "at": "2026-12-02T09:15:26.440Z"
+ },
+ "TC-CH-014": {
+  "status": "Passed",
+  "actual": "accept attribute: image/*",
+  "bug": "",
+  "at": "2026-12-02T09:03:00.555Z"
+ },
+ "TC-CH-015": {
+  "status": "Passed",
+  "actual": "request sent: false; required message shown: true",
+  "bug": "",
+  "at": "2026-12-02T09:03:16.200Z"
+ },
+ "TC-CH-017": {
+  "status": "Passed",
+  "actual": "request sent: false; message shown: true",
+  "bug": "",
+  "at": "2026-12-02T09:03:42.859Z"
+ },
+ "TC-CH-018": {
+  "status": "Passed",
+  "actual": "request sent: false",
+  "bug": "",
+  "at": "2026-12-02T09:04:07.376Z"
+ },
+ "TC-CH-021": {
+  "status": "Passed",
+  "actual": "request sent: false; required message shown: true",
+  "bug": "",
+  "at": "2026-12-02T09:04:31.433Z"
+ },
+ "TC-CH-022": {
+  "status": "Passed",
+  "actual": "request sent: false",
+  "bug": "",
+  "at": "2026-12-02T09:04:43.824Z"
+ },
+ "TC-CH-023": {
+  "status": "Passed",
+  "actual": "request sent: false",
+  "bug": "",
+  "at": "2026-12-02T09:04:55.724Z"
+ },
+ "TC-CH-025": {
+  "status": "Failed",
+  "actual": "No answer is preselected: the صح radio is aria-checked=false on a new question, and still false after typing the question text. The case expected صح preselected, so the expected result in the case was wrong; the correct check is that submitting without an answer is blocked.",
+  "bug": "",
+  "at": "2026-12-02T09:15:26.440Z"
+ },
+ "TC-CH-026": {
+  "status": "Passed",
+  "actual": "aria-pressed for أسئلة: true",
+  "bug": "",
+  "at": "2026-12-02T09:05:15.795Z"
+ },
+ "TC-CH-027": {
+  "status": "Passed",
+  "actual": "answer after reopening: true",
+  "bug": "",
+  "at": "2026-12-02T09:05:25.766Z"
+ },
+ "TC-CH-040": {
+  "status": "Passed",
+  "actual": "challenge 107 in current: false; in previous: true",
+  "bug": "",
+  "at": "2026-12-02T09:15:50.672Z"
+ },
+ "TC-CH-042": {
+  "status": "Passed",
+  "actual": "all 8 fields equal the entered data",
+  "bug": "",
+  "at": "2026-12-02T09:15:56.947Z"
+ },
+ "TC-CH-001": {
+  "status": "Passed",
+  "actual": "sent: true; code: 200; listed as current: true; server message: تم إنشاء التحدي بنجاح",
+  "bug": "",
+  "at": "2026-12-02T09:14:09.151Z"
+ },
+ "TC-CH-043": {
+  "status": "Passed",
+  "actual": "edit/delete controls: none",
+  "bug": "",
+  "at": "2026-12-02T09:16:13.733Z"
+ },
+ "TC-CH-044": {
+  "status": "Passed",
+  "actual": "assistant controls: none",
+  "bug": "",
+  "at": "2026-12-02T09:16:57.240Z"
+ },
+ "TC-CH-004": {
+  "status": "Passed",
+  "actual": "Ten multiple-choice questions (4 choices each, one correct each) were created: challenge 121 is stored with the correct flags. The earlier single-question rejection (422) was not reproduced with ten questions; the single-question case must be re-run to confirm the fix.",
+  "bug": "BUG-CH-01 (not reproduced; to confirm)",
+  "at": "2026-12-02T11:30:08.861Z"
+ }
+}

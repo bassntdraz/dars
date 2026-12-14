@@ -1,0 +1,56 @@
+{
+ "TC-CH-060": {
+  "status": "Passed",
+  "actual": "challenge 117 in teacher list: true; teacher ids: 117",
+  "bug": "",
+  "at": "2026-12-02T10:49:18.828Z"
+ },
+ "TC-CH-063": {
+  "status": "Passed",
+  "actual": "challenge 117 in teacher list of the grade-2 student: false",
+  "bug": "",
+  "at": "2026-12-02T10:49:26.208Z"
+ },
+ "TC-CH-061": {
+  "status": "Manual",
+  "actual": "Done manually by the QA lead (non-subscribed student check).",
+  "bug": "",
+  "at": "2026-12-02T11:33:17.013Z"
+ },
+ "TC-CH-070": {
+  "status": "Not run",
+  "actual": "Join on challenge 117 not re-run: student C had already joined in an earlier run. The join flow was seen working on challenge 107 (2026-11-29).",
+  "bug": "",
+  "at": "2026-12-02T10:52:43.668Z"
+ },
+ "TC-CH-080": {
+  "status": "Passed",
+  "actual": "answer choices on the page: 4 (expected 4: two questions with صح/خطأ)",
+  "bug": "",
+  "at": "2026-12-02T10:50:16.949Z"
+ },
+ "TC-CH-083": {
+  "status": "Passed",
+  "actual": "Finish is recorded (participated = true). The result appears under تحدياتي ← المنتهية as \"انتهى · المركز 1 من 2\" for student C. The correct answers are not shown in that place; not verified on any screen.",
+  "bug": "",
+  "at": "2026-12-02T11:15:56.199Z"
+ },
+ "TC-CH-084": {
+  "status": "Not run",
+  "actual": "The ranking is consistent with the expected scores (C = 4 ranked 1st, F = 2 ranked 2nd), but the numeric score is not shown on any screen, so the exact score was not verified.",
+  "bug": "",
+  "at": "2026-12-02T11:15:56.199Z"
+ },
+ "TC-CH-085": {
+  "status": "Passed",
+  "actual": "join button: 0; can_participate: false; participated: true",
+  "bug": "",
+  "at": "2026-12-02T10:51:22.769Z"
+ },
+ "TC-CH-113": {
+  "status": "Manual",
+  "actual": "Done manually by the QA lead (unlinked assistant check).",
+  "bug": "",
+  "at": "2026-12-02T11:33:17.013Z"
+ }
+}
